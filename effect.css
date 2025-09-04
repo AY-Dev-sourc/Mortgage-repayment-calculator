@@ -1,0 +1,60 @@
+:root{
+    /* colors */
+    --White: hsl(0, 0%, 100%);
+    --Slate100: hsl(202, 86%, 94%);
+    --Slate300: hsl(203, 41%, 72%);
+    --Slate500: hsl(200, 26%, 54%);
+    --Slate700: hsl(200, 24%, 40%);
+    --Slate900: hsl(202, 55%, 16%);
+    --Slate950: hsl(202, 50%, 13%);
+    --Lime: hsl(61, 70%, 52%);
+    --LightLime: hsl(61, 70%, 62%);
+    --Red: hsl(4, 69%, 50%);
+    /* Weights */
+    --Weight500: 500;
+    --Weight700: 700;
+}
+/* ----hover---- */
+.clear:hover{
+    color: var(--Slate900);
+}
+.input:hover{
+    border: 1px solid var(--Slate900);
+}
+.Repayment:hover,.InterstOnly:hover{
+    border: 1px solid var(--Lime);
+}
+.calculator:hover{
+    background-color: var(--LightLime);
+}
+/* ----active--- */
+.completed-Result{
+    display: none;
+}
+.hidden{
+    display: none;
+}
+.completed-Result.visible {
+    display: block;
+}
+.clearActive{
+    background-color: var(--LightLime);
+}
+/* radio input active */
+.Repayment input[type='radio']:checked + label .custom-radio,
+.InterstOnly input[type='radio']:checked + label .custom-radio {
+    border-color: var(--Lime);
+}
+
+.Repayment input[type='radio']:checked + label .custom-radio::after,
+.InterstOnly input[type='radio']:checked + label .custom-radio::after {
+    background-color: var(--Lime);
+}
+/* inpus Active */
+.iconActive{
+    color: var(--White);
+    background-color: var(--Red);
+}
+.inputActive{
+    border-color: var(--Red);
+}

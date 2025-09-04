@@ -1,0 +1,224 @@
+:root{
+    /* colors */
+    --White: hsl(0, 0%, 100%);
+    --Slate100: hsl(202, 86%, 94%);
+    --Slate300: hsl(203, 41%, 72%);
+    --Slate500: hsl(200, 26%, 54%);
+    --Slate700: hsl(200, 24%, 40%);
+    --Slate900: hsl(202, 55%, 16%);
+    --Slate950: hsl(202, 50%, 13%);
+    --Lime: hsl(61, 70%, 52%);
+    --Red: hsl(4, 69%, 50%);
+    /* Weights */
+    --Weight500: 500;
+    --Weight700: 700;
+}
+body{
+    background-color: var(--Slate100);
+}
+.container{
+    background-color: var(--White);
+}
+.result{
+    background-color: var(--Slate900);
+}
+/* hero style */
+.hero-title{
+    font-size: 1.5rem;
+    font-weight: var(--Weight700);
+    color: var(--Slate900);
+}
+.clear{
+    outline: none;
+    border: none;
+    text-decoration: underline;
+    background-color: inherit;
+    color: var(--Slate700);
+    font-weight: var(--Weight500);
+    cursor: pointer;
+    transition: 0.4s;
+}
+.hero-payment>div{
+    width: 100%;
+    height: 100%;
+}
+.hero-payment>div>label,.Amount>label,.Term>label,.Interest>label{
+    color: var(--Slate900);
+    font-size: 0.8rem;
+}
+.Repayment,.InterstOnly{
+    border: 1px solid var(--Slate700);
+    width: 100%;
+    padding: 0.2em 0.4em;
+    border-radius: 0.2em;
+    margin: 0.2em auto;
+    cursor: pointer;
+    transition: border 0.4s,background-color 0.2s;
+}
+/* radio input */
+.Repayment input[type='radio'], .InterstOnly input[type='radio']{
+    display: none;
+}
+.custom-radio {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--Slate900);
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+}
+.custom-radio:after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    background: var(--White);
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    /* opacity: 0; */
+    transition: opacity 0.2s;
+}
+
+.Repayment>label,.InterstOnly>label{
+    color: var(--Slate900);
+    font-weight: var(--Weight700);
+}
+.calculator{
+    outline: none;
+    border: none;
+    background-color: var(--Lime);
+    width: 100%;
+    padding: 0.4em;
+    border-radius: 1.4em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6em;
+    color: var(--Slate900);
+    font-weight: var(--Weight700);
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+/* hero inputs style */
+.input{
+    border: 1px solid var(--Slate700);
+    width: 100%;
+    border-radius: 0.2em;
+    margin: 0.2em auto;
+    transition: border 0.4s;
+}
+.icon{
+    width: auto;
+    padding: 0.4em 0.8em;
+    background-color: var(--Slate100);
+    color: var(--Slate900);
+    font-weight: var(--Weight700);
+}
+.input input{
+    color: var(--Slate900);
+    font-weight: var(--Weight700);
+    padding: 0.4em;
+    outline: none;
+    border: none;
+    width: 100%;
+}
+/* emty resulte style */
+.image{
+    width: 40%;
+    height: auto;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.result-Title{
+    font-size: 1.2rem;
+    color: var(--White);
+    font-weight: var(--Weight700);
+    margin: 0.4em 0;
+}
+.result-Description{
+    font-size: 0.8rem;
+    color: var(--White);
+    font-weight: var(--Weight500);
+    margin: 0.4em 0.8em;
+    text-align: center;
+    opacity: 0.6;
+}
+
+/* completed result style */
+.completed-Title{
+    color: var(--White);
+    font-size: 1.4rem;
+    margin: 0.6em 0;
+}
+.completed-Description{
+    color: var(--White);
+    opacity: 0.6;
+    font-size: 0.95rem;
+}
+.card{
+    outline: none;
+    border-top: 4px solid var(--Lime);
+    border-radius: 0.4em;
+    box-shadow: 2px 2px 5px var(--Slate950);
+}
+.Mounthy p, .Total p{
+    color: var(--White);
+    opacity: 0.5;
+    font-size: 0.8rem;
+    font-weight: var(--Weight500);
+    margin: 0.5em 0;
+}
+.line{
+    width: 85%;
+    height: 1px;
+    background-color: var(--White);
+    opacity: 0.2;
+    margin: 1em auto;
+}
+.Mounthy h1{
+    color: var(--Lime);
+    font-weight: var(--Weight700);
+    font-size: 1.6rem;
+}
+.Total h1{
+    color: var(--White);
+    font-weight: var(--Weight700);
+    font-size: 1.2rem;
+    margin: 0.4em 0;
+}
+.err{
+    color: var(--Red);
+    font-weight: var(--Weight700);
+    font-size: 0.7rem;
+}
+
+@media screen and (min-width:50em){
+    .container{
+        border-radius: 1em 1em 1em 3em;
+        box-shadow: 3px 3px 24px var(--Slate300);
+    }
+    .result{
+        border-radius: 0 1em 1em 3em ;
+    }
+}
+
+@media screen and (min-width:60em) {
+    .container{
+        border-radius: 1em;
+        box-shadow: 3px 3px 24px var(--Slate300);
+    }
+    /* hero style */
+    .calculator{
+        width: 60%;
+    }
+    /* emty resulte style */
+
+    /* hero inputs style */
+
+    /* completed result style */
+}

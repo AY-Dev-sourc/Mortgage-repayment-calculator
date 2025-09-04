@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage repayment calculator</title>
+    <link rel="shortcut icon" href="./images/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="effect.css">
+</head>
+<body>
+    <main class="container">
+        <form class="hero-form" id="form">
+            <div class="hero-intro">
+                <h1 class="hero-title">Mortgage Calculator</h1>
+                <button type="reset" class="clear" id="clearAll">Clear All</button>
+            </div>
+            <div class="hero-inputs">
+                <!-- Amount -->
+                <div class="Amount">
+                    <label for="Amount">Mortgage Amount</label>
+                    <div class="input">
+                        <div class="icon">£</div>
+                        <input id="Amount" name="amount" inputmode="numeric">
+                    </div>
+                    <div class="err"></div>
+                </div>
+                <!-- Term -->
+                <div class="Term">
+                    <label for="Term">Mortgage Term</label>
+                    <div class="input">
+                        <input id="Term" name="term" inputmode="numeric">
+                        <div class="icon">years</div>
+                    </div>
+                    <div class="err"></div>
+                </div>
+                <!-- Interest -->
+                <div class="Interest">
+                    <label for="Interest">Interest Rate</label>
+                    <div class="input">
+                        <input id="Interest" name="interest" inputmode="numeric">
+                        <div class="icon">%</div>
+                    </div>
+                    <div class="err"></div>
+                </div>
+            </div>
+            <div class="hero-payment">
+                <div id="payment">
+                    <label for="MortgageType">Mortgage Type</label>
+                    <div class="Repayment">
+                        <input type="radio" id="Repayment" name="type" value="repayment">
+                        <label for="Repayment">
+                            <span class="custom-radio"></span>
+                            Repayment
+                        </label>
+                    </div>
+                    <div class="InterstOnly">
+                        <input type="radio" id="InterestOnly" name="type" value="interestOnly">
+                        <label for="InterestOnly">
+                            <span class="custom-radio"></span>
+                            Interest Only
+                        </label>
+                    </div>
+                    <div class="err"></div>
+                </div>
+                <button type="submit" class="calculator">
+                    <img src="./images/icon-calculator.svg" alt="calculator"> Calculate Repayments
+                </button>
+            </div>
+        </form>
+        <section class="result">
+            <div class="emty-Result">
+                <div class="image">
+                    <img src="./images/illustration-empty.svg" alt="illustration">
+                </div>
+                <h1 class="result-Title">Results shown here</h1>
+                <p class="result-Description">
+                    Complete the form and click “calculate repayments” to see what 
+                    your monthly repayments would be.
+                </p>
+            </div>
+            <div class="completed-Result">
+                <h1 class="completed-Title">Your results</h1>
+                <p class="completed-Description">
+                    Your results are shown below based on the information you provided. 
+                    To adjust the results, edit the form and click “calculate repayments” again.
+                </p>
+                <div class="card">
+                    <div class="Mounthy">
+                        <p>Your monthly repayments</p>
+                        <h1 id="MounthyOutPut"></h1>
+                    </div>
+                    <div class="line"></div>
+                    <div class="Total">
+                        <p>Total you'll repay over the term</p>
+                        <h1 id="TotalOutPut"></h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

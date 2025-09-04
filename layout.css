@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans',sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: min(100%,28em);
+    min-height: inherit;
+    display: grid;
+    grid-template: 80% 1fr/1fr; /* 2 rows 1 columns */
+}
+.hero-form{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+}
+.result{
+    padding: 1em;
+    height: 100%;
+}
+/* hero layout */
+.hero-intro{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0.3em 0;
+}
+.hero-inputs{
+    display: grid;
+    grid-template: repeat(3,1fr)/1fr; /* 3 rows 1 columns */
+    gap: 0.6em;
+}
+/* hero inputs layout */
+.Amount{
+    grid-area: 1/1/2/2; /* row 1 column 1 */
+}
+.Term{
+    grid-area: 2/1/3/2; /* row 2 column 1 */
+}
+.Interest{
+    grid-area: 3/1/4/2; /* row 3 column 1 */
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-payment{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex: 1;
+}
+.calculator{
+    margin: 1em 0;
+}
+
+/* emty resulte layout */
+.emty-Result{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+/* completed result layout */
+.card{
+    margin: 1em 0;
+    padding: 1px;
+}
+
+/* ipad screen */
+@media screen and (min-width:50em) {
+    .container{
+        margin: auto;
+        width: 60%;
+        min-height: 80%;
+    }
+}
+
+/* laptop screen */
+@media screen and (min-width:60em) {
+    .container{
+        width: 60%;
+        min-height: 21em;
+        grid-template: 1fr/repeat(2,50%);
+    }
+    /* hero layout */
+    .hero-intro{
+        flex-direction: row;
+        align-items: center;
+    }
+    .hero-inputs{
+        grid-template: repeat(2,1fr)/repeat(2,1fr); /* 2 rows 2 columns */
+    }
+    .input {
+        gap: 0.4em;
+    }
+    /* hero inputs layout */
+    .Amount{
+        grid-area: 1/1/2/3; /* row 1 column 1-2 */
+    }
+    .Term{
+        grid-area: 2/1/3/2; /* row 2 column 1 */
+    }
+    .Interest{
+        grid-area: 2/2/3/3; /* row 2 column 2 */
+    }
+    /* emty resulte layout */
+
+    /* completed result layout */
+
+}
